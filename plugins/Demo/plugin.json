@@ -1,0 +1,10 @@
+{
+  "name": "Demo Plugin",
+  "slug": "demo",
+  "version": "1.0.0",
+  "description": "A sample plugin for FastAdmin-like extension architecture.",
+  "provider": "Plugins\\Demo\\Providers\\DemoPluginServiceProvider",
+  "meta": {
+    "author": "laravel-store"
+  }
+}

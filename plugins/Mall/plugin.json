@@ -1,0 +1,11 @@
+{
+  "name": "Mall Plugin",
+  "slug": "mall",
+  "version": "1.0.0",
+  "description": "Single-merchant WeChat mini-program mall plugin with server, admin and uniapp client.",
+  "provider": "Plugins\\Mall\\Providers\\MallPluginServiceProvider",
+  "meta": {
+    "author": "laravel-store",
+    "client": "uniapp"
+  }
+}
